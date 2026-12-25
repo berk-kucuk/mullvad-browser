@@ -1,8 +1,8 @@
 # Maintainer: Berk Kucuk <dev.berkkucukk@gmail.com>
 
 pkgname=mullvad-browser
-pkgver=16.0.1
-pkgrel=2
+pkgver=16.0.4
+pkgrel=1
 pkgdesc='Privacy-focused web browser developed by Mullvad VPN and the Tor Project'
 arch=('x86_64')
 url='https://mullvad.net/browser'
@@ -17,7 +17,7 @@ source=("https://cdn.mullvad.net/browser/${pkgver}/${pkgname}-linux-${arch[0]}-$
         "${pkgname}.sh"
         "${pkgname}.desktop"
         "policies.json")
-sha256sums=('c1760c918232a2a20bb91ad2fa23ca1f6639af3a4e91f774cbab0589d6c22446'
+sha256sums=('d84c0439872b2e7bc021be9a6e8d5e486337eb84c4adddbc39309393687764ac'
             'SKIP'
             '208f848e18d8e57972d6c6480f17ed4db4415ff59c190377e85b945fbb6feed5'
             'be68773ea965ab55f196f08041e73216bca36c8da70140f84c20b65ca56767da'
